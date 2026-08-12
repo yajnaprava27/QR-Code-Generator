@@ -1,0 +1,330 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4f46e5, #9333ea, #ec4899);
+    background-size: 300% 300%;
+    animation: bgAnimation 8s ease infinite;
+    padding: 20px;
+}
+
+@keyframes bgAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, .15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, .25),
+        inset 0 1px 0 rgba(255, 255, 255, .3);
+
+    animation: fadeIn .8s ease;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.container h1 {
+
+    color: #fff;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    letter-spacing: 1px;
+
+}
+
+input {
+
+    width: 100%;
+    padding: 15px 18px;
+    border: none;
+    border-radius: 15px;
+
+    font-size: 17px;
+    outline: none;
+
+    margin-bottom: 20px;
+
+    background: rgba(255, 255, 255, .9);
+
+    transition: .3s;
+
+}
+
+input:focus {
+
+    transform: scale(1.03);
+
+    box-shadow: 0 0 12px rgba(255, 255, 255, .8);
+
+}
+
+.buttons {
+
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 25px;
+
+}
+
+button {
+
+    flex: 1;
+    padding: 14px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+#generateBtn {
+
+    background: #ffffff;
+    color: #6d28d9;
+
+}
+
+#generateBtn:hover {
+
+    background: #6d28d9;
+    color: white;
+
+    transform: translateY(-4px);
+
+}
+
+#clearBtn {
+
+    background: #ef4444;
+    color: white;
+
+}
+
+#clearBtn:hover {
+
+    background: #dc2626;
+
+    transform: translateY(-4px);
+
+}
+
+.qr-box {
+
+    width: 260px;
+    height: 260px;
+
+    margin: 20px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .2);
+
+    overflow: hidden;
+
+    transition: .4s;
+
+}
+
+.qr-box:hover {
+
+    transform: scale(1.05);
+
+}
+
+#qrImage {
+
+    max-width: 90%;
+    max-height: 90%;
+    display: none;
+
+}
+
+#message {
+
+    margin-top: 15px;
+
+    color: #fff;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+}
+
+/* Floating Circles */
+
+body::before,
+body::after {
+
+    content: "";
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    z-index: -1;
+
+}
+
+body::before {
+
+    width: 220px;
+    height: 220px;
+
+    background: rgba(255, 255, 255, .15);
+
+    top: 8%;
+    left: 10%;
+
+}
+
+body::after {
+
+    width: 180px;
+    height: 180px;
+
+    background: rgba(255, 255, 255, .12);
+
+    bottom: 8%;
+    right: 10%;
+
+}
+
+/* Responsive */
+
+@media(max-width:500px) {
+
+    .container {
+
+        padding: 25px;
+
+    }
+
+    .container h1 {
+
+        font-size: 1.6rem;
+
+    }
+
+    .buttons {
+
+        flex-direction: column;
+
+    }
+
+    .qr-box {
+
+        width: 220px;
+        height: 220px;
+
+    }
+
+}
+
+.extra-buttons {
+
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+
+}
+
+.extra-buttons button {
+
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .3s;
+
+}
+
+#copyBtn {
+
+    background: #10b981;
+    color: white;
+
+}
+
+#copyBtn:hover {
+
+    background: #059669;
+    transform: translateY(-3px);
+
+}
+
+#shareBtn {
+
+    background: #f59e0b;
+    color: white;
+
+}
+
+#shareBtn:hover {
+
+    background: #d97706;
+    transform: translateY(-3px);
+
+}
